@@ -1,7 +1,5 @@
 To be able to toggle a boost on/off here are some scripts.
 
-You must be running version 2 of this integration at a minimum to use Cancel boost.
-
 Ensure to replace the entity id's and config_entry_id's with your own, pasting this code into a script then changing to visual editing will give you convenient selectors for them.
 
 ### Heating
